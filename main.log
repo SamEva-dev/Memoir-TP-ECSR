@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.11)  20 NOV 2026 12:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.11.11)  4 DEC 2026 18:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -810,15 +810,15 @@ Package caption Info: End \AtBeginDocument code.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-<images/couverture_image_session_2026_2027.png, id=226, 529.47812pt x 748.29562pt>
+<images/couverture_image_session_2026_2027.png, id=226, 1058.95625pt x 1496.59125pt>
 File: images/couverture_image_session_2026_2027.png Graphic file (type png)
 <use images/couverture_image_session_2026_2027.png>
 Package pdftex.def Info: images/couverture_image_session_2026_2027.png  used on input line 8.
-(pdftex.def)             Requested size: 597.55194pt x 845.09607pt.
+(pdftex.def)             Requested size: 597.50348pt x 845.05042pt.
  [1
 
 
- <./images/couverture_image_session_2026_2027.png>]) (main.toc
+ <./images/couverture_image_session_2026_2027.png (PNG copy)>]) (main.toc
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 3.
  (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -863,7 +863,7 @@ Chapitre 2.
 [2
 
 ]
-<images/organisation_afpa_nice_simplifiee.png, id=309, 560.59438pt x 315.1775pt>
+<images/organisation_afpa_nice_simplifiee.png, id=307, 560.59438pt x 315.1775pt>
 File: images/organisation_afpa_nice_simplifiee.png Graphic file (type png)
 <use images/organisation_afpa_nice_simplifiee.png>
 Package pdftex.def Info: images/organisation_afpa_nice_simplifiee.png  used on input line 32.
@@ -881,7 +881,7 @@ Overfull \hbox (1.56854pt too wide) in paragraph at lines 1--1
 [5
 
 ]
-<images/diagnostic_afpa_13_repondants.png, id=327, 1750.54pt x 905.3825pt>
+<images/diagnostic_afpa_13_repondants.png, id=326, 1750.54pt x 905.3825pt>
 File: images/diagnostic_afpa_13_repondants.png Graphic file (type png)
 <use images/diagnostic_afpa_13_repondants.png>
 Package pdftex.def Info: images/diagnostic_afpa_13_repondants.png  used on input line 47.
@@ -891,7 +891,7 @@ Chapitre 4.
 [8
 
 ]
-chapitres/04_analyse.tex:114: ignored error: Infinite glue shrinkage found in box being split [9] [10]
+chapitres/04_analyse.tex:108: ignored error: Infinite glue shrinkage found in box being split [9] [10]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: a4paper
@@ -928,28 +928,28 @@ chapitres/04_analyse.tex:114: ignored error: Infinite glue shrinkage found in bo
 
 
 
-]) (chapitres/05_contenu.tex
+] [12]) (chapitres/05_contenu.tex
 Chapitre 5.
-[12
+[13
 
 
 
 
-] [13{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}] [14]) (chapitres/06_analyse_prestation.tex [15]
+] [14{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}] [15]) (chapitres/06_analyse_prestation.tex [16]
 Chapitre 6.
-) (chapitres/07_veille.tex [16
+) (chapitres/07_veille.tex [17
 
 ]
 Chapitre 7.
-) (chapitres/08_conclusion.tex [17
+) (chapitres/08_conclusion.tex [18
 
 ]
 Chapitre 8.
-) (chapitres/09_remerciements.tex [18
+) (chapitres/09_remerciements.tex [19
 
 ]
 Chapitre 9.
-) (chapitres/10_annexes.tex [19
+) (chapitres/10_annexes.tex [20
 
 ]
 Annexe A.
@@ -958,384 +958,384 @@ Underfull \hbox (badness 10000) in paragraph at lines 22--23
 []|\T1/lmr/m/n/10.95 (+20) Échanges dis-po-
  []
 
-chapitres/10_annexes.tex:28: ignored error: Infinite glue shrinkage found in box being split [20
+chapitres/10_annexes.tex:28: ignored error: Infinite glue shrinkage found in box being split [21
 
-] [21]
-<images/annexes/echanges/a01_20260909_proposition.png, id=404, 2055.68pt x 1031.855pt>
+] [22]
+<images/annexes/echanges/a01_20260909_proposition.png, id=408, 2055.68pt x 1031.855pt>
 File: images/annexes/echanges/a01_20260909_proposition.png Graphic file (type png)
 <use images/annexes/echanges/a01_20260909_proposition.png>
 Package pdftex.def Info: images/annexes/echanges/a01_20260909_proposition.png  used on input line 40.
 (pdftex.def)             Requested size: 681.70142pt x 342.18214pt.
- [22
+ [23
 
 
  <./images/annexes/echanges/a01_20260909_proposition.png>]
-<images/annexes/echanges/a02_20260910_accord.png, id=411, 2055.68pt x 889.3225pt>
+<images/annexes/echanges/a02_20260910_accord.png, id=414, 2055.68pt x 889.3225pt>
 File: images/annexes/echanges/a02_20260910_accord.png Graphic file (type png)
 <use images/annexes/echanges/a02_20260910_accord.png>
 Package pdftex.def Info: images/annexes/echanges/a02_20260910_accord.png  used on input line 49.
 (pdftex.def)             Requested size: 681.70142pt x 294.91574pt.
- [23
-
-
-
- <./images/annexes/echanges/a02_20260910_accord.png>]
-<images/annexes/echanges/a03_20260911_envoi_quest.png, id=417, 1015.29312pt x 167.62625pt>
-File: images/annexes/echanges/a03_20260911_envoi_quest.png Graphic file (type png)
-<use images/annexes/echanges/a03_20260911_envoi_quest.png>
-Package pdftex.def Info: images/annexes/echanges/a03_20260911_envoi_quest.png  used on input line 58.
-(pdftex.def)             Requested size: 681.71461pt x 112.55197pt.
  [24
 
 
 
- <./images/annexes/echanges/a03_20260911_envoi_quest.png>]
-<images/annexes/echanges/a04_20260911_pj_absente.png, id=423, 2055.68pt x 831.105pt>
-File: images/annexes/echanges/a04_20260911_pj_absente.png Graphic file (type png)
-<use images/annexes/echanges/a04_20260911_pj_absente.png>
-Package pdftex.def Info: images/annexes/echanges/a04_20260911_pj_absente.png  used on input line 67.
-(pdftex.def)             Requested size: 681.70142pt x 275.60974pt.
+ <./images/annexes/echanges/a02_20260910_accord.png>]
+<images/annexes/echanges/a03_20260911_envoi_quest.png, id=420, 1015.29312pt x 167.62625pt>
+File: images/annexes/echanges/a03_20260911_envoi_quest.png Graphic file (type png)
+<use images/annexes/echanges/a03_20260911_envoi_quest.png>
+Package pdftex.def Info: images/annexes/echanges/a03_20260911_envoi_quest.png  used on input line 58.
+(pdftex.def)             Requested size: 681.71461pt x 112.55197pt.
  [25
 
 
 
- <./images/annexes/echanges/a04_20260911_pj_absente.png>]
-<images/annexes/echanges/a05_20260923_questionnaire.png, id=429, 1026.83624pt x 513.92pt>
-File: images/annexes/echanges/a05_20260923_questionnaire.png Graphic file (type png)
-<use images/annexes/echanges/a05_20260923_questionnaire.png>
-Package pdftex.def Info: images/annexes/echanges/a05_20260923_questionnaire.png  used on input line 76.
-(pdftex.def)             Requested size: 681.70943pt x 341.1879pt.
+ <./images/annexes/echanges/a03_20260911_envoi_quest.png>]
+<images/annexes/echanges/a04_20260911_pj_absente.png, id=426, 2055.68pt x 831.105pt>
+File: images/annexes/echanges/a04_20260911_pj_absente.png Graphic file (type png)
+<use images/annexes/echanges/a04_20260911_pj_absente.png>
+Package pdftex.def Info: images/annexes/echanges/a04_20260911_pj_absente.png  used on input line 67.
+(pdftex.def)             Requested size: 681.70142pt x 275.60974pt.
  [26
 
 
 
- <./images/annexes/echanges/a05_20260923_questionnaire.png>] [27
+ <./images/annexes/echanges/a04_20260911_pj_absente.png>]
+<images/annexes/echanges/a05_20260923_questionnaire.png, id=432, 1026.83624pt x 513.92pt>
+File: images/annexes/echanges/a05_20260923_questionnaire.png Graphic file (type png)
+<use images/annexes/echanges/a05_20260923_questionnaire.png>
+Package pdftex.def Info: images/annexes/echanges/a05_20260923_questionnaire.png  used on input line 76.
+(pdftex.def)             Requested size: 681.70943pt x 341.1879pt.
+ [27
+
+
+
+ <./images/annexes/echanges/a05_20260923_questionnaire.png>] [28
 
 ]
-<images/annexes/questionnaire_commanditaire-1.png, id=439, 597.432pt x 845.559pt>
+<images/annexes/questionnaire_commanditaire-1.png, id=443, 597.432pt x 845.559pt>
 File: images/annexes/questionnaire_commanditaire-1.png Graphic file (type png)
 <use images/annexes/questionnaire_commanditaire-1.png>
 Package pdftex.def Info: images/annexes/questionnaire_commanditaire-1.png  used on input line 87.
 (pdftex.def)             Requested size: 418.82375pt x 592.79042pt.
- [28
+ [29
 
  <./images/annexes/questionnaire_commanditaire-1.png (PNG copy)>]
-<images/annexes/questionnaire_commanditaire-2.png, id=446, 597.432pt x 845.559pt>
+<images/annexes/questionnaire_commanditaire-2.png, id=449, 597.432pt x 845.559pt>
 File: images/annexes/questionnaire_commanditaire-2.png Graphic file (type png)
 <use images/annexes/questionnaire_commanditaire-2.png>
 Package pdftex.def Info: images/annexes/questionnaire_commanditaire-2.png  used on input line 94.
 (pdftex.def)             Requested size: 418.82375pt x 592.79042pt.
- [29
+ [30
 
  <./images/annexes/questionnaire_commanditaire-2.png (PNG copy)>]
-<images/annexes/questionnaire_commanditaire-3.png, id=452, 597.432pt x 845.559pt>
+<images/annexes/questionnaire_commanditaire-3.png, id=455, 597.432pt x 845.559pt>
 File: images/annexes/questionnaire_commanditaire-3.png Graphic file (type png)
 <use images/annexes/questionnaire_commanditaire-3.png>
 Package pdftex.def Info: images/annexes/questionnaire_commanditaire-3.png  used on input line 101.
 (pdftex.def)             Requested size: 418.82375pt x 592.79042pt.
- [30
+ [31
 
  <./images/annexes/questionnaire_commanditaire-3.png (PNG copy)>]
-<images/annexes/questionnaire_commanditaire-4.png, id=458, 597.432pt x 845.559pt>
+<images/annexes/questionnaire_commanditaire-4.png, id=461, 597.432pt x 845.559pt>
 File: images/annexes/questionnaire_commanditaire-4.png Graphic file (type png)
 <use images/annexes/questionnaire_commanditaire-4.png>
 Package pdftex.def Info: images/annexes/questionnaire_commanditaire-4.png  used on input line 108.
 (pdftex.def)             Requested size: 418.82375pt x 592.79042pt.
- [31
+ [32
 
  <./images/annexes/questionnaire_commanditaire-4.png (PNG copy)>]
-<images/annexes/questionnaire_commanditaire-5.png, id=464, 597.432pt x 845.559pt>
+<images/annexes/questionnaire_commanditaire-5.png, id=467, 597.432pt x 845.559pt>
 File: images/annexes/questionnaire_commanditaire-5.png Graphic file (type png)
 <use images/annexes/questionnaire_commanditaire-5.png>
 Package pdftex.def Info: images/annexes/questionnaire_commanditaire-5.png  used on input line 115.
 (pdftex.def)             Requested size: 418.82375pt x 592.79042pt.
- [32
+ [33
 
- <./images/annexes/questionnaire_commanditaire-5.png (PNG copy)>] [33]
-<images/annexes/echanges/a06_20260928_reponse_afpa.png, id=474, 2055.68pt x 898.35625pt>
+ <./images/annexes/questionnaire_commanditaire-5.png (PNG copy)>] [34]
+<images/annexes/echanges/a06_20260928_reponse_afpa.png, id=478, 2055.68pt x 898.35625pt>
 File: images/annexes/echanges/a06_20260928_reponse_afpa.png Graphic file (type png)
 <use images/annexes/echanges/a06_20260928_reponse_afpa.png>
 Package pdftex.def Info: images/annexes/echanges/a06_20260928_reponse_afpa.png  used on input line 126.
 (pdftex.def)             Requested size: 681.70142pt x 297.9115pt.
- [34
+ [35
 
 
  <./images/annexes/echanges/a06_20260928_reponse_afpa.png>]
-<images/annexes/echanges/a07_20260928_demande_rdv.png, id=481, 2055.68pt x 925.4575pt>
+<images/annexes/echanges/a07_20260928_demande_rdv.png, id=484, 2055.68pt x 925.4575pt>
 File: images/annexes/echanges/a07_20260928_demande_rdv.png Graphic file (type png)
 <use images/annexes/echanges/a07_20260928_demande_rdv.png>
 Package pdftex.def Info: images/annexes/echanges/a07_20260928_demande_rdv.png  used on input line 135.
 (pdftex.def)             Requested size: 681.70142pt x 306.89877pt.
- [35
-
-
-
- <./images/annexes/echanges/a07_20260928_demande_rdv.png>]
-<images/annexes/echanges/a08_20260928_date_et_rdv.png, id=487, 2055.68pt x 932.48375pt>
-File: images/annexes/echanges/a08_20260928_date_et_rdv.png Graphic file (type png)
-<use images/annexes/echanges/a08_20260928_date_et_rdv.png>
-Package pdftex.def Info: images/annexes/echanges/a08_20260928_date_et_rdv.png  used on input line 144.
-(pdftex.def)             Requested size: 681.70142pt x 309.2288pt.
  [36
 
 
 
- <./images/annexes/echanges/a08_20260928_date_et_rdv.png>]
-<images/annexes/echanges/a09_20260928_confirmation.png, id=493, 2055.68pt x 272.01625pt>
-File: images/annexes/echanges/a09_20260928_confirmation.png Graphic file (type png)
-<use images/annexes/echanges/a09_20260928_confirmation.png>
-Package pdftex.def Info: images/annexes/echanges/a09_20260928_confirmation.png  used on input line 153.
-(pdftex.def)             Requested size: 681.70142pt x 90.2056pt.
+ <./images/annexes/echanges/a07_20260928_demande_rdv.png>]
+<images/annexes/echanges/a08_20260928_date_et_rdv.png, id=490, 2055.68pt x 932.48375pt>
+File: images/annexes/echanges/a08_20260928_date_et_rdv.png Graphic file (type png)
+<use images/annexes/echanges/a08_20260928_date_et_rdv.png>
+Package pdftex.def Info: images/annexes/echanges/a08_20260928_date_et_rdv.png  used on input line 144.
+(pdftex.def)             Requested size: 681.70142pt x 309.2288pt.
  [37
 
 
 
- <./images/annexes/echanges/a09_20260928_confirmation.png>]
-<images/annexes/echanges/a10_20260928_invitation.png, id=499, 2055.68pt x 825.0825pt>
-File: images/annexes/echanges/a10_20260928_invitation.png Graphic file (type png)
-<use images/annexes/echanges/a10_20260928_invitation.png>
-Package pdftex.def Info: images/annexes/echanges/a10_20260928_invitation.png  used on input line 162.
-(pdftex.def)             Requested size: 681.70142pt x 273.61258pt.
+ <./images/annexes/echanges/a08_20260928_date_et_rdv.png>]
+<images/annexes/echanges/a09_20260928_confirmation.png, id=496, 2055.68pt x 272.01625pt>
+File: images/annexes/echanges/a09_20260928_confirmation.png Graphic file (type png)
+<use images/annexes/echanges/a09_20260928_confirmation.png>
+Package pdftex.def Info: images/annexes/echanges/a09_20260928_confirmation.png  used on input line 153.
+(pdftex.def)             Requested size: 681.70142pt x 90.2056pt.
  [38
 
 
 
- <./images/annexes/echanges/a10_20260928_invitation.png>]
-<images/annexes/echanges/a11_20260928_pj_absente.png, id=505, 2055.68pt x 240.9pt>
-File: images/annexes/echanges/a11_20260928_pj_absente.png Graphic file (type png)
-<use images/annexes/echanges/a11_20260928_pj_absente.png>
-Package pdftex.def Info: images/annexes/echanges/a11_20260928_pj_absente.png  used on input line 171.
-(pdftex.def)             Requested size: 681.70142pt x 79.88687pt.
+ <./images/annexes/echanges/a09_20260928_confirmation.png>]
+<images/annexes/echanges/a10_20260928_invitation.png, id=502, 2055.68pt x 825.0825pt>
+File: images/annexes/echanges/a10_20260928_invitation.png Graphic file (type png)
+<use images/annexes/echanges/a10_20260928_invitation.png>
+Package pdftex.def Info: images/annexes/echanges/a10_20260928_invitation.png  used on input line 162.
+(pdftex.def)             Requested size: 681.70142pt x 273.61258pt.
  [39
 
 
 
- <./images/annexes/echanges/a11_20260928_pj_absente.png>]
-<images/annexes/echanges/a12_20260929_questionnaire_recu.png, id=511, 1009.27063pt x 218.8175pt>
-File: images/annexes/echanges/a12_20260929_questionnaire_recu.png Graphic file (type png)
-<use images/annexes/echanges/a12_20260929_questionnaire_recu.png>
-Package pdftex.def Info: images/annexes/echanges/a12_20260929_questionnaire_recu.png  used on input line 180.
-(pdftex.def)             Requested size: 681.70569pt x 147.79893pt.
+ <./images/annexes/echanges/a10_20260928_invitation.png>]
+<images/annexes/echanges/a11_20260928_pj_absente.png, id=508, 2055.68pt x 240.9pt>
+File: images/annexes/echanges/a11_20260928_pj_absente.png Graphic file (type png)
+<use images/annexes/echanges/a11_20260928_pj_absente.png>
+Package pdftex.def Info: images/annexes/echanges/a11_20260928_pj_absente.png  used on input line 171.
+(pdftex.def)             Requested size: 681.70142pt x 79.88687pt.
  [40
 
 
 
- <./images/annexes/echanges/a12_20260929_questionnaire_recu.png>] [41
+ <./images/annexes/echanges/a11_20260928_pj_absente.png>]
+<images/annexes/echanges/a12_20260929_questionnaire_recu.png, id=515, 1009.27063pt x 218.8175pt>
+File: images/annexes/echanges/a12_20260929_questionnaire_recu.png Graphic file (type png)
+<use images/annexes/echanges/a12_20260929_questionnaire_recu.png>
+Package pdftex.def Info: images/annexes/echanges/a12_20260929_questionnaire_recu.png  used on input line 180.
+(pdftex.def)             Requested size: 681.70569pt x 147.79893pt.
+ [41
+
+
+
+ <./images/annexes/echanges/a12_20260929_questionnaire_recu.png>] [42
 
 ]
-<images/annexes/questionnaire_stagiaires-1.png, id=522, 614.295pt x 794.97pt>
+<images/annexes/questionnaire_stagiaires-1.png, id=525, 614.295pt x 794.97pt>
 File: images/annexes/questionnaire_stagiaires-1.png Graphic file (type png)
 <use images/annexes/questionnaire_stagiaires-1.png>
 Package pdftex.def Info: images/annexes/questionnaire_stagiaires-1.png  used on input line 191.
 (pdftex.def)             Requested size: 418.82375pt x 542.01595pt.
- [42
+ [43
 
  <./images/annexes/questionnaire_stagiaires-1.png (PNG copy)>]
-<images/annexes/questionnaire_stagiaires-2.png, id=528, 614.295pt x 794.97pt>
+<images/annexes/questionnaire_stagiaires-2.png, id=531, 614.295pt x 794.97pt>
 File: images/annexes/questionnaire_stagiaires-2.png Graphic file (type png)
 <use images/annexes/questionnaire_stagiaires-2.png>
 Package pdftex.def Info: images/annexes/questionnaire_stagiaires-2.png  used on input line 198.
 (pdftex.def)             Requested size: 418.82375pt x 542.01595pt.
- [43
+ [44
 
  <./images/annexes/questionnaire_stagiaires-2.png (PNG copy)>]
-<images/annexes/questionnaire_stagiaires-3.png, id=534, 614.295pt x 794.97pt>
+<images/annexes/questionnaire_stagiaires-3.png, id=537, 614.295pt x 794.97pt>
 File: images/annexes/questionnaire_stagiaires-3.png Graphic file (type png)
 <use images/annexes/questionnaire_stagiaires-3.png>
 Package pdftex.def Info: images/annexes/questionnaire_stagiaires-3.png  used on input line 205.
 (pdftex.def)             Requested size: 418.82375pt x 542.01595pt.
- [44
+ [45
 
  <./images/annexes/questionnaire_stagiaires-3.png (PNG copy)>]
-<images/annexes/questionnaire_stagiaires-4.png, id=540, 614.295pt x 794.97pt>
+<images/annexes/questionnaire_stagiaires-4.png, id=543, 614.295pt x 794.97pt>
 File: images/annexes/questionnaire_stagiaires-4.png Graphic file (type png)
 <use images/annexes/questionnaire_stagiaires-4.png>
 Package pdftex.def Info: images/annexes/questionnaire_stagiaires-4.png  used on input line 212.
 (pdftex.def)             Requested size: 418.82375pt x 542.01595pt.
- [45
+ [46
 
  <./images/annexes/questionnaire_stagiaires-4.png (PNG copy)>]
-<images/annexes/questionnaire_stagiaires-5.png, id=546, 614.295pt x 794.97pt>
+<images/annexes/questionnaire_stagiaires-5.png, id=550, 614.295pt x 794.97pt>
 File: images/annexes/questionnaire_stagiaires-5.png Graphic file (type png)
 <use images/annexes/questionnaire_stagiaires-5.png>
 Package pdftex.def Info: images/annexes/questionnaire_stagiaires-5.png  used on input line 219.
 (pdftex.def)             Requested size: 418.82375pt x 542.01595pt.
- [46
+ [47
 
  <./images/annexes/questionnaire_stagiaires-5.png (PNG copy)>]
-<images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png, id=553, 2055.68pt x 820.06375pt>
+<images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png, id=556, 2055.68pt x 820.06375pt>
 File: images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png Graphic file (type png)
 <use images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png>
 Package pdftex.def Info: images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png  used on input line 230.
 (pdftex.def)             Requested size: 681.70142pt x 271.94827pt.
- [47
+ [48
 
 
  <./images/annexes/echanges/a13_20261026_questionnaire_stagiaires.png>]
-<images/annexes/echanges/a14_20261026_accord_diffusion.png, id=559, 2055.68pt x 787.94376pt>
+<images/annexes/echanges/a14_20261026_accord_diffusion.png, id=562, 2055.68pt x 787.94376pt>
 File: images/annexes/echanges/a14_20261026_accord_diffusion.png Graphic file (type png)
 <use images/annexes/echanges/a14_20261026_accord_diffusion.png>
 Package pdftex.def Info: images/annexes/echanges/a14_20261026_accord_diffusion.png  used on input line 239.
 (pdftex.def)             Requested size: 681.70142pt x 261.29668pt.
- [48
-
-
-
- <./images/annexes/echanges/a14_20261026_accord_diffusion.png>]
-<images/annexes/echanges/a15_20261029_relance.png, id=565, 1025.33063pt x 415.5525pt>
-File: images/annexes/echanges/a15_20261029_relance.png Graphic file (type png)
-<use images/annexes/echanges/a15_20261029_relance.png>
-Package pdftex.def Info: images/annexes/echanges/a15_20261029_relance.png  used on input line 248.
-(pdftex.def)             Requested size: 681.69551pt x 276.28188pt.
  [49
 
 
 
- <./images/annexes/echanges/a15_20261029_relance.png>]
-<images/annexes/echanges/a16_20261029_confirmation_retour.png, id=571, 1025.8325pt x 417.56pt>
-File: images/annexes/echanges/a16_20261029_confirmation_retour.png Graphic file (type png)
-<use images/annexes/echanges/a16_20261029_confirmation_retour.png>
-Package pdftex.def Info: images/annexes/echanges/a16_20261029_confirmation_retour.png  used on input line 257.
-(pdftex.def)             Requested size: 681.70049pt x 277.48276pt.
+ <./images/annexes/echanges/a14_20261026_accord_diffusion.png>]
+<images/annexes/echanges/a15_20261029_relance.png, id=568, 1025.33063pt x 415.5525pt>
+File: images/annexes/echanges/a15_20261029_relance.png Graphic file (type png)
+<use images/annexes/echanges/a15_20261029_relance.png>
+Package pdftex.def Info: images/annexes/echanges/a15_20261029_relance.png  used on input line 248.
+(pdftex.def)             Requested size: 681.69551pt x 276.28188pt.
  [50
 
 
 
- <./images/annexes/echanges/a16_20261029_confirmation_retour.png>] [51
+ <./images/annexes/echanges/a15_20261029_relance.png>]
+<images/annexes/echanges/a16_20261029_confirmation_retour.png, id=574, 1025.8325pt x 417.56pt>
+File: images/annexes/echanges/a16_20261029_confirmation_retour.png Graphic file (type png)
+<use images/annexes/echanges/a16_20261029_confirmation_retour.png>
+Package pdftex.def Info: images/annexes/echanges/a16_20261029_confirmation_retour.png  used on input line 257.
+(pdftex.def)             Requested size: 681.70049pt x 277.48276pt.
+ [51
+
+
+
+ <./images/annexes/echanges/a16_20261029_confirmation_retour.png>] [52
 
 ]
-<images/annexes/echanges/a17_20261113_validation_deux_themes.png, id=581, 2055.68pt x 1000.73875pt>
+<images/annexes/echanges/a17_20261113_validation_deux_themes.png, id=585, 2055.68pt x 1000.73875pt>
 File: images/annexes/echanges/a17_20261113_validation_deux_themes.png Graphic file (type png)
 <use images/annexes/echanges/a17_20261113_validation_deux_themes.png>
 Package pdftex.def Info: images/annexes/echanges/a17_20261113_validation_deux_themes.png  used on input line 270.
 (pdftex.def)             Requested size: 681.70142pt x 331.86343pt.
- [52
+ [53
 
 
  <./images/annexes/echanges/a17_20261113_validation_deux_themes.png>]
-<images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png, id=588, 2055.68pt x 812.03375pt>
+<images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png, id=591, 2055.68pt x 812.03375pt>
 File: images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png Graphic file (type png)
 <use images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png>
 Package pdftex.def Info: images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png  used on input line 279.
 (pdftex.def)             Requested size: 681.70142pt x 269.28537pt.
- [53
+ [54
 
 
 
- <./images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png>] [54
+ <./images/annexes/echanges/a18_20261116_20261118_organigramme_relance.png>] [55
 
 ]
-<images/annexes/echanges/a19_20261119_transmission_organigramme.png, id=598, 2055.68pt x 867.24pt>
+<images/annexes/echanges/a19_20261119_transmission_organigramme.png, id=601, 2055.68pt x 867.24pt>
 File: images/annexes/echanges/a19_20261119_transmission_organigramme.png Graphic file (type png)
 <use images/annexes/echanges/a19_20261119_transmission_organigramme.png>
 Package pdftex.def Info: images/annexes/echanges/a19_20261119_transmission_organigramme.png  used on input line 291.
 (pdftex.def)             Requested size: 681.70142pt x 287.59279pt.
- [55
+ [56
 
 
  <./images/annexes/echanges/a19_20261119_transmission_organigramme.png>]
-<images/annexes/organigramme_afpa-1.png, id=604, 597.432pt x 845.559pt>
+<images/annexes/organigramme_afpa-1.png, id=607, 597.432pt x 845.559pt>
 File: images/annexes/organigramme_afpa-1.png Graphic file (type png)
 <use images/annexes/organigramme_afpa-1.png>
 Package pdftex.def Info: images/annexes/organigramme_afpa-1.png  used on input line 300.
 (pdftex.def)             Requested size: 257.32832pt x 364.20259pt.
- [56
+ [57
 
 
 
- <./images/annexes/organigramme_afpa-1.png (PNG copy)>] [57
+ <./images/annexes/organigramme_afpa-1.png (PNG copy)>] [58
 
 ]
-<images/annexes/echanges/p01_20261011_demande_materiel.png, id=613, 2055.68pt x 1162.3425pt>
+<images/annexes/echanges/p01_20261011_demande_materiel.png, id=617, 2055.68pt x 1162.3425pt>
 File: images/annexes/echanges/p01_20261011_demande_materiel.png Graphic file (type png)
 <use images/annexes/echanges/p01_20261011_demande_materiel.png>
 Package pdftex.def Info: images/annexes/echanges/p01_20261011_demande_materiel.png  used on input line 312.
 (pdftex.def)             Requested size: 619.93958pt x 350.53224pt.
- [58
+ [59
 
 
  <./images/annexes/echanges/p01_20261011_demande_materiel.png>]
-<images/annexes/echanges/p02_20261012_reponse_prefecture.png, id=620, 1016.29688pt x 297.11pt>
+<images/annexes/echanges/p02_20261012_reponse_prefecture.png, id=623, 1016.29688pt x 297.11pt>
 File: images/annexes/echanges/p02_20261012_reponse_prefecture.png Graphic file (type png)
 <use images/annexes/echanges/p02_20261012_reponse_prefecture.png>
 Package pdftex.def Info: images/annexes/echanges/p02_20261012_reponse_prefecture.png  used on input line 321.
 (pdftex.def)             Requested size: 681.72177pt x 199.2984pt.
- [59
-
-
-
- <./images/annexes/echanges/p02_20261012_reponse_prefecture.png>]
-<images/annexes/echanges/p03_20261030_convention_signee.png, id=626, 2055.68pt x 681.54625pt>
-File: images/annexes/echanges/p03_20261030_convention_signee.png Graphic file (type png)
-<use images/annexes/echanges/p03_20261030_convention_signee.png>
-Package pdftex.def Info: images/annexes/echanges/p03_20261030_convention_signee.png  used on input line 330.
-(pdftex.def)             Requested size: 681.70142pt x 226.0133pt.
  [60
 
 
 
- <./images/annexes/echanges/p03_20261030_convention_signee.png>] [61
+ <./images/annexes/echanges/p02_20261012_reponse_prefecture.png>]
+<images/annexes/echanges/p03_20261030_convention_signee.png, id=629, 2055.68pt x 681.54625pt>
+File: images/annexes/echanges/p03_20261030_convention_signee.png Graphic file (type png)
+<use images/annexes/echanges/p03_20261030_convention_signee.png>
+Package pdftex.def Info: images/annexes/echanges/p03_20261030_convention_signee.png  used on input line 330.
+(pdftex.def)             Requested size: 681.70142pt x 226.0133pt.
+ [61
+
+
+
+ <./images/annexes/echanges/p03_20261030_convention_signee.png>] [62
 
 ]
-<images/annexes/echanges/p04_20261110_convention_prefecture.png, id=636, 2055.68pt x 656.4525pt>
+<images/annexes/echanges/p04_20261110_convention_prefecture.png, id=639, 2055.68pt x 656.4525pt>
 File: images/annexes/echanges/p04_20261110_convention_prefecture.png Graphic file (type png)
 <use images/annexes/echanges/p04_20261110_convention_prefecture.png>
 Package pdftex.def Info: images/annexes/echanges/p04_20261110_convention_prefecture.png  used on input line 342.
 (pdftex.def)             Requested size: 681.70142pt x 217.69176pt.
- [62
+ [63
 
 
  <./images/annexes/echanges/p04_20261110_convention_prefecture.png>]
-<images/annexes/echanges/p05_20261110_confirmation_dates.png, id=642, 2055.68pt x 240.9pt>
+<images/annexes/echanges/p05_20261110_confirmation_dates.png, id=645, 2055.68pt x 240.9pt>
 File: images/annexes/echanges/p05_20261110_confirmation_dates.png Graphic file (type png)
 <use images/annexes/echanges/p05_20261110_confirmation_dates.png>
 Package pdftex.def Info: images/annexes/echanges/p05_20261110_confirmation_dates.png  used on input line 351.
 (pdftex.def)             Requested size: 681.70142pt x 79.88687pt.
- [63
-
-
-
- <./images/annexes/echanges/p05_20261110_confirmation_dates.png>]
-<images/annexes/echanges/p06_20261112_plages_horaires.png, id=648, 2055.68pt x 409.53pt>
-File: images/annexes/echanges/p06_20261112_plages_horaires.png Graphic file (type png)
-<use images/annexes/echanges/p06_20261112_plages_horaires.png>
-Package pdftex.def Info: images/annexes/echanges/p06_20261112_plages_horaires.png  used on input line 360.
-(pdftex.def)             Requested size: 681.70142pt x 135.8077pt.
  [64
 
 
 
- <./images/annexes/echanges/p06_20261112_plages_horaires.png>]
-<images/annexes/echanges/p07_20261112_immatriculation.png, id=655, 2055.68pt x 268.00125pt>
-File: images/annexes/echanges/p07_20261112_immatriculation.png Graphic file (type png)
-<use images/annexes/echanges/p07_20261112_immatriculation.png>
-Package pdftex.def Info: images/annexes/echanges/p07_20261112_immatriculation.png  used on input line 369.
-(pdftex.def)             Requested size: 681.70142pt x 88.87415pt.
+ <./images/annexes/echanges/p05_20261110_confirmation_dates.png>]
+<images/annexes/echanges/p06_20261112_plages_horaires.png, id=652, 2055.68pt x 409.53pt>
+File: images/annexes/echanges/p06_20261112_plages_horaires.png Graphic file (type png)
+<use images/annexes/echanges/p06_20261112_plages_horaires.png>
+Package pdftex.def Info: images/annexes/echanges/p06_20261112_plages_horaires.png  used on input line 360.
+(pdftex.def)             Requested size: 681.70142pt x 135.8077pt.
  [65
 
 
 
- <./images/annexes/echanges/p07_20261112_immatriculation.png>]
-<images/annexes/echanges/p08_20261112_demande_acces.png, id=661, 2055.68pt x 379.4175pt>
-File: images/annexes/echanges/p08_20261112_demande_acces.png Graphic file (type png)
-<use images/annexes/echanges/p08_20261112_demande_acces.png>
-Package pdftex.def Info: images/annexes/echanges/p08_20261112_demande_acces.png  used on input line 378.
-(pdftex.def)             Requested size: 681.70142pt x 125.82184pt.
+ <./images/annexes/echanges/p06_20261112_plages_horaires.png>]
+<images/annexes/echanges/p07_20261112_immatriculation.png, id=658, 2055.68pt x 268.00125pt>
+File: images/annexes/echanges/p07_20261112_immatriculation.png Graphic file (type png)
+<use images/annexes/echanges/p07_20261112_immatriculation.png>
+Package pdftex.def Info: images/annexes/echanges/p07_20261112_immatriculation.png  used on input line 369.
+(pdftex.def)             Requested size: 681.70142pt x 88.87415pt.
  [66
 
 
 
- <./images/annexes/echanges/p08_20261112_demande_acces.png>]
-<images/annexes/echanges/p09_20261112_acces_cadam.png, id=667, 2055.68pt x 475.7775pt>
-File: images/annexes/echanges/p09_20261112_acces_cadam.png Graphic file (type png)
-<use images/annexes/echanges/p09_20261112_acces_cadam.png>
-Package pdftex.def Info: images/annexes/echanges/p09_20261112_acces_cadam.png  used on input line 387.
-(pdftex.def)             Requested size: 681.70142pt x 157.77658pt.
+ <./images/annexes/echanges/p07_20261112_immatriculation.png>]
+<images/annexes/echanges/p08_20261112_demande_acces.png, id=664, 2055.68pt x 379.4175pt>
+File: images/annexes/echanges/p08_20261112_demande_acces.png Graphic file (type png)
+<use images/annexes/echanges/p08_20261112_demande_acces.png>
+Package pdftex.def Info: images/annexes/echanges/p08_20261112_demande_acces.png  used on input line 378.
+(pdftex.def)             Requested size: 681.70142pt x 125.82184pt.
  [67
 
 
 
- <./images/annexes/echanges/p09_20261112_acces_cadam.png>]) [68
+ <./images/annexes/echanges/p08_20261112_demande_acces.png>]
+<images/annexes/echanges/p09_20261112_acces_cadam.png, id=670, 2055.68pt x 475.7775pt>
+File: images/annexes/echanges/p09_20261112_acces_cadam.png Graphic file (type png)
+<use images/annexes/echanges/p09_20261112_acces_cadam.png>
+Package pdftex.def Info: images/annexes/echanges/p09_20261112_acces_cadam.png  used on input line 387.
+(pdftex.def)             Requested size: 681.70142pt x 157.77658pt.
+ [68
+
+
+
+ <./images/annexes/echanges/p09_20261112_acces_cadam.png>]) [69
 
 ] (main.aux)
  ***********
@@ -1346,17 +1346,17 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 10AFF8977AC5B01A78089337DEF206BE;13836.
  ) 
 Here is how much of TeX's memory you used:
- 28421 strings out of 467871
- 537293 string characters out of 5428442
- 967634 words of memory out of 5000000
+ 28432 strings out of 467871
+ 537416 string characters out of 5428442
+ 972634 words of memory out of 5000000
  56474 multiletter control sequences out of 15000+600000
- 709067 words of font info for 169 fonts, out of 8000000 for 9000
+ 709537 words of font info for 174 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,13n,117p,1419b,721s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmcsc10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb>
-Output written on main.pdf (71 pages, 10217413 bytes).
+Output written on main.pdf (72 pages, 9944063 bytes).
 PDF statistics:
- 758 PDF objects out of 1000 (max. 8388607)
- 142 named destinations out of 1000 (max. 500000)
+ 761 PDF objects out of 1000 (max. 8388607)
+ 143 named destinations out of 1000 (max. 500000)
  45719 words of extra memory for PDF output out of 51595 (max. 10000000)
 
