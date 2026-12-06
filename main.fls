@@ -350,6 +350,11 @@ INPUT C:\Users\samev\AppData\Local\MiKTeX\fonts\map\pdftex\pdftex.map
 INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-ec.enc
 OUTPUT main.toc
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr10.tfm
+INPUT .\chapitres\09_remerciements.tex
+INPUT .\chapitres\09_remerciements.tex
+INPUT .\chapitres\09_remerciements.tex
+INPUT .\chapitres\09_remerciements.tex
+INPUT chapitres\09_remerciements.tex
 INPUT .\chapitres\01_introduction.tex
 INPUT .\chapitres\01_introduction.tex
 INPUT .\chapitres\01_introduction.tex
@@ -408,9 +413,6 @@ INPUT .\chapitres\05_contenu.tex
 INPUT .\chapitres\05_contenu.tex
 INPUT .\chapitres\05_contenu.tex
 INPUT chapitres\05_contenu.tex
-INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-rm.enc
-INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-mathit.enc
-INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-mathsy.enc
 INPUT .\chapitres\06_analyse_prestation.tex
 INPUT .\chapitres\06_analyse_prestation.tex
 INPUT .\chapitres\06_analyse_prestation.tex
@@ -426,11 +428,6 @@ INPUT .\chapitres\08_conclusion.tex
 INPUT .\chapitres\08_conclusion.tex
 INPUT .\chapitres\08_conclusion.tex
 INPUT chapitres\08_conclusion.tex
-INPUT .\chapitres\09_remerciements.tex
-INPUT .\chapitres\09_remerciements.tex
-INPUT .\chapitres\09_remerciements.tex
-INPUT .\chapitres\09_remerciements.tex
-INPUT chapitres\09_remerciements.tex
 INPUT .\chapitres\10_annexes.tex
 INPUT .\chapitres\10_annexes.tex
 INPUT .\chapitres\10_annexes.tex
@@ -709,6 +706,83 @@ INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
 INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
 INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
 INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q1.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q2.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q3.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q4.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q5.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q6.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q7.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\satisfaction_q8.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT main.aux
 INPUT .\main.out
 INPUT .\main.out
@@ -720,8 +794,6 @@ INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx8.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx8.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmcsc10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmcsc10.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi10.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr8.pfb
@@ -730,5 +802,3 @@ INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri8.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri8.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmsy10.pfb
-INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmsy10.pfb
