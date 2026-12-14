@@ -377,6 +377,8 @@ INPUT .\images\organisation_afpa_nice_simplifiee.png
 INPUT .\images\organisation_afpa_nice_simplifiee.png
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmcsc10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx8.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr12.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx12.tfm
 INPUT .\chapitres\03_contexte.tex
 INPUT .\chapitres\03_contexte.tex
 INPUT .\chapitres\03_contexte.tex
@@ -399,8 +401,6 @@ INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy5.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr12.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx12.tfm
 INPUT .\chapitres\04_analyse.tex
 INPUT .\chapitres\04_analyse.tex
 INPUT .\chapitres\04_analyse.tex
@@ -440,6 +440,9 @@ INPUT .\chapitres\10_annexes.tex
 INPUT .\chapitres\10_annexes.tex
 INPUT .\chapitres\10_annexes.tex
 INPUT chapitres\10_annexes.tex
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr17.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx12.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr9.tfm
 INPUT .\images\annexes\echanges\a01_20260909_proposition.png
 INPUT .\images\annexes\echanges\a01_20260909_proposition.png
 INPUT .\images\annexes\echanges\a01_20260909_proposition.png
@@ -454,69 +457,6 @@ INPUT .\images\annexes\echanges\a02_20260910_accord.png
 INPUT .\images\annexes\echanges\a02_20260910_accord.png
 INPUT .\images\annexes\echanges\a02_20260910_accord.png
 INPUT .\images\annexes\echanges\a02_20260910_accord.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a03_20260911_envoi_quest.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a04_20260911_pj_absente.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\echanges\a05_20260923_questionnaire.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-1.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-2.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-3.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-4.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\questionnaire_commanditaire-5.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
-INPUT .\images\annexes\echanges\a06_20260928_reponse_afpa.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
@@ -524,34 +464,6 @@ INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
 INPUT .\images\annexes\echanges\a07_20260928_demande_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a08_20260928_date_et_rdv.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a09_20260928_confirmation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a10_20260928_invitation.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
-INPUT .\images\annexes\echanges\a11_20260928_pj_absente.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
@@ -559,69 +471,6 @@ INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
 INPUT .\images\annexes\echanges\a12_20260929_questionnaire_recu.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-1.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-2.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-3.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-4.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\questionnaire_stagiaires-5.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a13_20261026_questionnaire_stagiaires.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a14_20261026_accord_diffusion.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a15_20261029_relance.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
-INPUT .\images\annexes\echanges\a16_20261029_confirmation_retour.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
@@ -629,13 +478,6 @@ INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
 INPUT .\images\annexes\echanges\a17_20261113_validation_deux_themes.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
-INPUT .\images\annexes\echanges\a18_20261116_20261118_organigramme_relance.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
@@ -643,20 +485,34 @@ INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
 INPUT .\images\annexes\echanges\a19_20261119_transmission_organigramme.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\organigramme_afpa-1.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
-INPUT .\images\annexes\echanges\p01_20261011_demande_materiel.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-1.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_commanditaire-3.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-1.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
+INPUT .\images\annexes\questionnaire_stagiaires-4.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
@@ -664,13 +520,6 @@ INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
 INPUT .\images\annexes\echanges\p02_20261012_reponse_prefecture.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
-INPUT .\images\annexes\echanges\p03_20261030_convention_signee.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
@@ -678,48 +527,6 @@ INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
 INPUT .\images\annexes\echanges\p04_20261110_convention_prefecture.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p05_20261110_confirmation_dates.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p06_20261112_plages_horaires.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p07_20261112_immatriculation.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p08_20261112_demande_acces.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\echanges\p09_20261112_acces_cadam.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
-INPUT .\images\annexes\action_20261204\kahoot_synthese.png
 INPUT .\images\annexes\action_20261204\satisfaction_q1.png
 INPUT .\images\annexes\action_20261204\satisfaction_q1.png
 INPUT .\images\annexes\action_20261204\satisfaction_q1.png
@@ -776,13 +583,13 @@ INPUT .\images\annexes\action_20261204\satisfaction_q8.png
 INPUT .\images\annexes\action_20261204\satisfaction_q8.png
 INPUT .\images\annexes\action_20261204\satisfaction_q8.png
 INPUT .\images\annexes\action_20261204\satisfaction_q8.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
-INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
+INPUT .\images\annexes\action_20261204\kahoot_synthese.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
@@ -790,6 +597,15 @@ INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
 INPUT .\images\annexes\action_20261204\feuille_presence_anonymisee.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT .\images\annexes\action_20261204\publication_linkedin_muriel.png
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbx9.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmbxi10.tfm
 INPUT main.aux
 INPUT .\main.out
 INPUT .\main.out
@@ -799,12 +615,18 @@ INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx12.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx12.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx8.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx8.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx9.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx9.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbxi10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbxi10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmcsc10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmcsc10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr8.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr8.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr9.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr9.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmri8.pfb
